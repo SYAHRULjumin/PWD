@@ -26,3 +26,6 @@ if ($user && password_verify($password, $user['password'])) {
     header('Location: data.php');
     exit;
 }   
+
+    header('Location: login.php');
+        exit;
